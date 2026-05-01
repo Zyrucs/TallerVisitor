@@ -1,0 +1,8 @@
+com\mycompany\tallervisitor\Producto.class
+com\mycompany\tallervisitor\ProductoDigital.class
+com\mycompany\tallervisitor\Visitor.class
+com\mycompany\tallervisitor\DescuentoVisitor.class
+com\mycompany\tallervisitor\Main.class
+com\mycompany\tallervisitor\ReporteVisitor.class
+com\mycompany\tallervisitor\ImpuestoVisitor.class
+com\mycompany\tallervisitor\ProductoFisico.class
